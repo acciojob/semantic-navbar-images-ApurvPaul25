@@ -1,2 +1,31 @@
+.navbar{
+	list-style: none;
+	display: flex;
+	gap: 20px;
+	background-color: #6666;
+}
 
-/* Your CSS Code here. */
+.navbar li a {
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.navbar li a:hover {
+	color: slategray
+}
+
+.h2{
+	margin-top: 24px;
+}
+
+.image-container{
+	display: flex;
+	gap: 24px;
+	margin-top: 10px;
+}
+
+.image-container img{
+	border: 2px solid gray;
+	border-radius: 4px;
+}
